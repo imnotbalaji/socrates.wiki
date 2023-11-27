@@ -10,4 +10,7 @@
 * `/api/quiz/index` - Send JSON data of all quizzes a user has access to 
 * `/api/quiz/:id` - Send JSON data for a given quiz
 * `/api/quiz/create` - Create a quiz with given topic, level
-* `/api/quiz/update` - Update a given question with a given answer
+
+#### Question Routes 
+
+* `/api/question/:id` - Record an answer to a specific question 
