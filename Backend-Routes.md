@@ -6,3 +6,7 @@
 * `/api/users/profile` - Show User Profile
 
 ### Quiz Routes
+
+* `/api/quiz/index` - Send JSON data of all quizzes a user has access to 
+* `/api/quiz/:id` - Send JSON data for a given quiz
+* `/api/quiz/create` - Create a quiz with given topic, level
