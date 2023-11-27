@@ -10,7 +10,16 @@
 #### Taking a quiz
 * User sees a question and the options. 
 * User chooses an option from the presented option. Clicking submit finalizes the choice
-* Immediately finds out whether it is right or wrong. Option to ask for answer/ explanation. (should we allow choosing one mroe option)
+* Immediately finds out whether it is right or wrong. Option to ask for answer/ explanation. (should we allow choosing one more option)
 * Backend registers all the answers, and whether it is correctly chosen or not .
 * At any point, frontend can show the status on whether a quiz was taken/ completion status/ answers correct / answers etc.
+
+Feature 3 - Quiz Retakes 
+
+* Go back and retake any answer.
+
+Feature 4 - User Show page
+
+* Statistics on different quiz taken - completion status/ right answers etc.
+
 
