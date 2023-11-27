@@ -22,7 +22,7 @@
 
 Feature 3 - Quiz Retakes 
 x
-* Go back and retake any answer.
+* Go back and retake any quiz.
 
 Feature 4 - User Show page - 
 
