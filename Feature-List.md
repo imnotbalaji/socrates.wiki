@@ -2,7 +2,7 @@
 
 * User can sign up with email and password; Appropriate validations are performed and database stores a hashed Password.
 * User can login with their email and password. If not valid, show appropriate error messages.
-* User sees a splash page without logging in and a logged in user sees their "home page"
+* User sees a splash page without logging in and a logged in user sees their  (1) "home page" (2) Navbar with option to logout (3) link to User show page
 
 
 ### Feature 1/2 - Create and Take a  Quiz - 3 days - (11/28 - 11/30)
