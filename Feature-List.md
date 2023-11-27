@@ -1,7 +1,13 @@
 ### Feature 0 - User Auth 
 ### Feature 1/2 - Create and Take a  Quiz
+
+#### Creating a quiz
 * Logged In User clicks on "create quiz", shows a form - enters a subject and comfort level 
 * Backend creates a quiz with 10 questions (to begin with) - you can extend to add 10 more and so on .. Each question has (1) question, (2) four options (3) One right answer. Questions are mutiple choice with one right answer only.
+* Backend fetches questions from OpenAI API based on the subject and the level specified
 * Logged in User sees a "create quiz" and sees all the quizzes that they have created (Bonus: sharing of quizzes and public quizzes)
 * On creating a quiz, they are navigated to the quiz "show" page to take the quiz. 
-
+#### Taking a quiz
+* User sees a question and the options. 
+* User chooses an option from the presented option. Clicking submit finalizes the choice
+* Immediately finds out whether it is right or wrong.
