@@ -20,13 +20,13 @@
 * Backend registers all the answers, and whether it is correctly chosen or not .
 * At any point, frontend can show the status on whether a quiz was taken/ completion status/ answers correct / answers etc.
 
-### Feature 3 - Quiz Retakes - 1 day (12/1)
+### Feature 3 - Quiz Retakes - 1-2 days (12/1 - 12/2)
 
 * Go back and retake any quiz.
 * Updates the answers in the database 
 * Records attempts 
 
-### Feature 4 - User Show page - 1 day (12/2)
+### Feature 4 - User Show page - 1 day (12/3)
 
 * Statistics on different quiz taken - completion status/ right answers etc.
 
