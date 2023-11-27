@@ -1,4 +1,9 @@
 ### Feature 0 - User Auth 
+
+* User can sign up with email and password; Appropriate validations are performed and database stores a hashed Password.
+* User can login with their email and password. If not valid, show appropriate error messages.
+* User sees a splash page without logging in and a logged in user sees their "home page"
+
 ### Feature 1/2 - Create and Take a  Quiz
 
 #### Creating a quiz
