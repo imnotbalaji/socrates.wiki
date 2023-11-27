@@ -10,4 +10,4 @@
 #### Taking a quiz
 * User sees a question and the options. 
 * User chooses an option from the presented option. Clicking submit finalizes the choice
-* Immediately finds out whether it is right or wrong.
+* Immediately finds out whether it is right or wrong. Option to ask for answer/ explanation. (should we allow choosing one mroe option)
