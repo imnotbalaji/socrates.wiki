@@ -1,12 +1,13 @@
-### Feature 0 - User Auth 
+### Feature 0 - User Auth - 1 Day - (11/27)
 
 * User can sign up with email and password; Appropriate validations are performed and database stores a hashed Password.
 * User can login with their email and password. If not valid, show appropriate error messages.
 * User sees a splash page without logging in and a logged in user sees their "home page"
 
-### Feature 1/2 - Create and Take a  Quiz
 
-#### Creating a quiz
+### Feature 1/2 - Create and Take a  Quiz - 3 days - (11/28 - 11/30)
+
+#### Creating a quiz 
 * Logged In User clicks on "create quiz", shows a form - enters a subject and comfort level 
 * Backend creates a quiz with 10 questions (to begin with) - you can extend to add 10 more and so on .. Each question has (1) question, (2) four options (3) One right answer. Questions are mutiple choice with one right answer only.
 * Backend fetches questions from OpenAI API based on the subject and the level specified
@@ -20,10 +21,10 @@
 * At any point, frontend can show the status on whether a quiz was taken/ completion status/ answers correct / answers etc.
 
 Feature 3 - Quiz Retakes 
-
+x
 * Go back and retake any answer.
 
-Feature 4 - User Show page
+Feature 4 - User Show page - 
 
 * Statistics on different quiz taken - completion status/ right answers etc.
 
