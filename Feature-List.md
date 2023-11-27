@@ -23,6 +23,8 @@
 ### Feature 3 - Quiz Retakes - 1 day (12/1)
 
 * Go back and retake any quiz.
+* Updates the answers in the database 
+* Records attempts 
 
 ### Feature 4 - User Show page - 1 day (12/2)
 
