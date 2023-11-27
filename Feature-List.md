@@ -11,3 +11,4 @@
 * User sees a question and the options. 
 * User chooses an option from the presented option. Clicking submit finalizes the choice
 * Immediately finds out whether it is right or wrong. Option to ask for answer/ explanation. (should we allow choosing one mroe option)
+* Backend registers all the answers, and whether it is correctly chosen or not .
