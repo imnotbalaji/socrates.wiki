@@ -12,3 +12,5 @@
 * User chooses an option from the presented option. Clicking submit finalizes the choice
 * Immediately finds out whether it is right or wrong. Option to ask for answer/ explanation. (should we allow choosing one mroe option)
 * Backend registers all the answers, and whether it is correctly chosen or not .
+* At any point, frontend can show the status on whether a quiz was taken/ completion status/ answers correct / answers etc.
+
